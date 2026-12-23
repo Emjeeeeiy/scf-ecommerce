@@ -81,7 +81,7 @@
               @click="scrollPastHero"
             >
               <!-- pl matches the tracking so the label stays optically centered -->
-              <span class="pl-[0.3em] text-[11px] font-semibold uppercase tracking-[0.3em]">Scroll down</span>
+              <span class="pl-[0.3em] text-[11px] font-semibold uppercase tracking-[0.3em]">Scroll</span>
               <ChevronDown :size="20" stroke-width="1.5" class="scroll-cue-icon" />
             </button>
           </div>
